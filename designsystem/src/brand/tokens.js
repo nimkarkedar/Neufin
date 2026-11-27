@@ -15,7 +15,11 @@ export const violetScale = [
 ];
 
 export const coreColours = [
-  { name: 'Electric Violet', token: 'electric-violet', hex: '#7E22FF', role: 'Same as Violet 600.' },
+  {
+    name: 'Electric Violet', token: 'electric-violet', hex: '#7E22FF', role: 'Same as Violet 600.',
+    // Locked by Kedar, 2026-11-27. Print can't reach the screen violet; approve against a printed Pantone swatch.
+    print: { rgb: '126, 34, 255', pantone: 'Pantone 266 C', cmyk: 'C 76 / M 90 / Y 0 / K 0' },
+  },
   { name: 'Near Black', token: 'near-black', hex: '#19161F' },
   { name: 'Warm White', token: 'warm-white', hex: '#F7F5FA', role: 'Page background on the website.' },
 ];
